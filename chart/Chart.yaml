@@ -5,7 +5,7 @@ type: application
 # EffVer (https://jacobtomlinson.dev/effver/): pre-1.0 collapses to 0.MACRO.MICRO.
 version: 0.1.0
 # Matches the wrapped upstream Harbor application version.
-appVersion: "2.15.1"
+appVersion: "2.15.5"
 home: https://github.com/nebari-dev/harbor-pack
 sources:
   - https://github.com/nebari-dev/harbor-pack
@@ -14,6 +14,8 @@ maintainers:
   - name: OpenTeams
     email: info@openteams.com
 dependencies:
+  # Keep at 1.19.5 (Harbor 2.15.5) or later: earlier images trust the
+  # compromised eMudhra (emSign) CAs and lack Go's blocklist for them (#27).
   - name: harbor
-    version: "1.19.1"
+    version: "1.19.5"
     repository: https://helm.goharbor.io
