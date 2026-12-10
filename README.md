@@ -14,7 +14,7 @@ chart and adds Nebari integration: gateway routing, a landing-page card, and **K
 
 | Concern | How the pack handles it |
 |---|---|
-| Deployment | Wraps `harbor/harbor` (chart `1.19.1`, app `2.15.1`) as a Helm subchart under the `harbor:` values key. |
+| Deployment | Wraps `harbor/harbor` (chart `1.19.5`, app `2.15.5`) as a Helm subchart under the `harbor:` values key. |
 | Routing / TLS | A `NebariApp` CR points the nebari-operator at Harbor's nginx front Service; the shared gateway terminates TLS and routes to it. |
 | Landing card | `NebariApp.spec.landingPage` renders a Harbor card on the Nebari landing page. |
 | **SSO** | The operator provisions a Keycloak OIDC client + Secret; a post-install Job switches Harbor into `oidc_auth` mode using those credentials. See [Authentication](#authentication). |
