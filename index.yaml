@@ -1,0 +1,26 @@
+apiVersion: v1
+entries:
+  harbor-pack:
+  - apiVersion: v2
+    appVersion: 2.15.5
+    created: "2026-12-10T00:32:33.505077527Z"
+    dependencies:
+    - name: harbor
+      repository: https://helm.goharbor.io
+      version: 1.19.5
+    description: Harbor OCI registry (container images, Helm charts, OCI artifacts)
+      with Trivy vulnerability scanning and Keycloak SSO, for Nebari.
+    digest: 53fc4545c7bfae43654bc1561ccfb63bb940a4877c2f1faf0e8a513d3e05e553
+    home: https://github.com/nebari-dev/harbor-pack
+    maintainers:
+    - email: info@openteams.com
+      name: OpenTeams
+    name: harbor-pack
+    sources:
+    - https://github.com/nebari-dev/harbor-pack
+    - https://github.com/goharbor/harbor
+    type: application
+    urls:
+    - https://github.com/nebari-dev/harbor-pack/releases/download/harbor-pack-0.1.1/harbor-pack-0.1.1.tgz
+    version: 0.1.1
+generated: "2026-12-10T00:32:33.500255895Z"
